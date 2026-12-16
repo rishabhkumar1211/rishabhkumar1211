@@ -1,0 +1,26 @@
+{
+  "username": "rishabhkumar1211",
+  "name": "Rishabh Kumar",
+  "accent": "#d7ff3c",
+  "roles": ["Senior Software Engineer", "React & Next.js", "Delhi, India"],
+  "chips": ["The Loom", "React · Next.js · TypeScript"],
+  "headlines": [
+    "I build fast, scalable frontends with React and Next.js.",
+    "React Native, TypeScript, Redux Toolkit and Node.js.",
+    "I have led a team of 5 developers."
+  ],
+  "about": "Senior Software Engineer based in Delhi. I build web and mobile products with React, Next.js, React Native, TypeScript, Redux Toolkit and Node.js, and I have led a team of 5 developers. My repos here are MERN and Next.js projects: a Jira-style Kanban app, a movie search app and a link-sharing app.",
+  "now": "building products at The Loom.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/rishabh1299", "url": "https://www.linkedin.com/in/rishabh1299"},
+    {"kind": "website", "label": "Portfolio", "handle": "rishabh-portfolio-coral.vercel.app", "url": "https://rishabh-portfolio-coral.vercel.app/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "jira-clone", "description": "Full stack Kanban app, a Jira clone built with React, Node, MongoDB and Material-UI.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "MOVIESVERSE", "description": "React web app to search movies and TV shows using the TMDB API, Redux Toolkit and Material-UI.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Link-Sharing-App", "description": "React app where users create and share their own links to relevant platforms.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "TaskManagement", "description": "Task management system built with Next.js.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["react", "nextjs", "ts", "js", "nodejs", "redux", "mongodb", "html", "css", "git"]
+}
