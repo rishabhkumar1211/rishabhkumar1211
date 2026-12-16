@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rishabh Kumar. Senior Software Engineer / React &amp; Next.js / Delhi, India.">
+  <img src="assets/hero.svg" width="100%" alt="Rishabh Kumar. Senior Software Engineer (4+ Yrs) / Full-Stack &amp; AI/RAG / Delhi, India.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build fast, scalable frontends with React and Next.js. React Native, TypeScript, Redux Toolkit and Node.js. I have led a team of 5 developers. Senior Software Engineer based in Delhi. I build web and mobile products with React, Next.js, React Native, TypeScript, Redux Toolkit and Node.js, and I have led a team of 5 developers. My repos here are MERN and Next.js projects: a Jira-style Kanban app, a movie search app and a link-sharing app. Right now: building products at The Loom.">
+  <img src="assets/about.svg" width="100%" alt="4+ years shipping scalable web, mobile &amp; AI products. Frontend architecture + Python &amp; RAG-powered AI workflows. Leading 5 engineers across React, Next.js &amp; Node.js. Senior Software Engineer with 4+ years of experience building production web and mobile applications across React, Next.js, React Native, TypeScript, and Node.js. I have led a 5-engineer team from architecture to launch and build AI/RAG workflows using Python, embeddings, and vector search for grounded LLM experiences. Right now: shipping full-stack products &amp; AI/RAG features at The Loom.">
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rishabhkumar1211/jira-clone"><img src="assets/project-1.svg" width="49%" alt="jira-clone: Full stack Kanban app, a Jira clone built with React, Node, MongoDB and Material-UI."></a>
-  <a href="https://github.com/rishabhkumar1211/MOVIESVERSE"><img src="assets/project-2.svg" width="49%" alt="MOVIESVERSE: React web app to search movies and TV shows using the TMDB API, Redux Toolkit and Material-UI."></a>
-  <a href="https://github.com/rishabhkumar1211/Link-Sharing-App"><img src="assets/project-3.svg" width="49%" alt="Link-Sharing-App: React app where users create and share their own links to relevant platforms."></a>
-  <a href="https://github.com/rishabhkumar1211/TaskManagement"><img src="assets/project-4.svg" width="49%" alt="TaskManagement: Task management system built with Next.js."></a>
+  <a href="https://github.com/rishabhkumar1211/Ai-resume"><img src="assets/project-1.svg" width="49%" alt="Ai-resume: AI-powered ATS resume optimizer using React, DOCX parsing, and Groq LLM API proxy."></a>
+  <a href="https://github.com/rishabhkumar1211/virtualizedTable"><img src="assets/project-2.svg" width="49%" alt="virtualizedTable: High-performance virtualized data table built with React, TypeScript &amp; react-window."></a>
+  <a href="https://github.com/rishabhkumar1211/Nested-Dnd"><img src="assets/project-3.svg" width="49%" alt="Nested-Dnd: Multi-level nested drag-and-drop list engine engineered with React and TypeScript."></a>
+  <a href="https://github.com/rishabhkumar1211/jira-clone"><img src="assets/project-4.svg" width="49%" alt="jira-clone: Full-stack Kanban workflow platform built with React, Node.js, MongoDB &amp; MUI."></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: react, nextjs, ts, js, nodejs, redux, mongodb, html, css, git">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: react, nextjs, ts, nodejs, redux, py, fastapi, postgres, mongodb, redis, docker, git">
 </p>
 
 <p align="center">

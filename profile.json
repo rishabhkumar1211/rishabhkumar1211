@@ -2,25 +2,25 @@
   "username": "rishabhkumar1211",
   "name": "Rishabh Kumar",
   "accent": "#d7ff3c",
-  "roles": ["Senior Software Engineer", "React & Next.js", "Delhi, India"],
-  "chips": ["The Loom", "React · Next.js · TypeScript"],
+  "roles": ["Senior Software Engineer (4+ Yrs)", "Full-Stack & AI/RAG", "Delhi, India"],
+  "chips": ["The Loom · 4+ Yrs Exp", "React · Next.js · TypeScript · RAG"],
   "headlines": [
-    "I build fast, scalable frontends with React and Next.js.",
-    "React Native, TypeScript, Redux Toolkit and Node.js.",
-    "I have led a team of 5 developers."
+    "4+ years shipping scalable web, mobile & AI products.",
+    "Frontend architecture + Python & RAG-powered AI workflows.",
+    "Leading 5 engineers across React, Next.js & Node.js."
   ],
-  "about": "Senior Software Engineer based in Delhi. I build web and mobile products with React, Next.js, React Native, TypeScript, Redux Toolkit and Node.js, and I have led a team of 5 developers. My repos here are MERN and Next.js projects: a Jira-style Kanban app, a movie search app and a link-sharing app.",
-  "now": "building products at The Loom.",
+  "about": "Senior Software Engineer with 4+ years of experience building production web and mobile applications across React, Next.js, React Native, TypeScript, and Node.js. I have led a 5-engineer team from architecture to launch and build AI/RAG workflows using Python, embeddings, and vector search for grounded LLM experiences.",
+  "now": "shipping full-stack products & AI/RAG features at The Loom.",
   "links": [
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/rishabh1299", "url": "https://www.linkedin.com/in/rishabh1299"},
     {"kind": "website", "label": "Portfolio", "handle": "rishabh-portfolio-coral.vercel.app", "url": "https://rishabh-portfolio-coral.vercel.app/"}
   ],
-  "work_subtitle": "things I built",
+  "work_subtitle": "architecture, UI systems & AI engineering",
   "projects": [
-    {"repo": "jira-clone", "description": "Full stack Kanban app, a Jira clone built with React, Node, MongoDB and Material-UI.", "language": "JavaScript", "language_color": "#f1e05a"},
-    {"repo": "MOVIESVERSE", "description": "React web app to search movies and TV shows using the TMDB API, Redux Toolkit and Material-UI.", "language": "JavaScript", "language_color": "#f1e05a"},
-    {"repo": "Link-Sharing-App", "description": "React app where users create and share their own links to relevant platforms.", "language": "JavaScript", "language_color": "#f1e05a"},
-    {"repo": "TaskManagement", "description": "Task management system built with Next.js.", "language": "JavaScript", "language_color": "#f1e05a"}
+    {"repo": "Ai-resume", "description": "AI-powered ATS resume optimizer using React, DOCX parsing, and Groq LLM API proxy.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "virtualizedTable", "description": "High-performance virtualized data table built with React, TypeScript & react-window.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "Nested-Dnd", "description": "Multi-level nested drag-and-drop list engine engineered with React and TypeScript.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "jira-clone", "description": "Full-stack Kanban workflow platform built with React, Node.js, MongoDB & MUI.", "language": "JavaScript", "language_color": "#f1e05a"}
   ],
-  "tools": ["react", "nextjs", "ts", "js", "nodejs", "redux", "mongodb", "html", "css", "git"]
+  "tools": ["react", "nextjs", "ts", "nodejs", "redux", "py", "fastapi", "postgres", "mongodb", "redis", "docker", "git"]
 }
