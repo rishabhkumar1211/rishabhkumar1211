@@ -2,25 +2,32 @@
   "username": "rishabhkumar1211",
   "name": "Rishabh Kumar",
   "accent": "#d7ff3c",
-  "roles": ["Senior Software Engineer (4+ Yrs)", "Full-Stack & AI/RAG", "Delhi, India"],
-  "chips": ["The Loom · 4+ Yrs Exp", "React · Next.js · TypeScript · RAG"],
+  "roles": ["Senior Software Engineer (4+ Yrs)", "MERN · React Native · GenAI/RAG", "Delhi, India"],
+  "chips": ["The Loom · 4+ Yrs Exp", "MERN · React Native · RAG & GenAI"],
   "headlines": [
-    "4+ years shipping scalable web, mobile & AI products.",
-    "Frontend architecture + Python & RAG-powered AI workflows.",
-    "Leading 5 engineers across React, Next.js & Node.js."
+    "4+ years building MERN, React Native & GenAI apps.",
+    "Architecting RAG pipelines, embeddings & vector search.",
+    "Leading 5 engineers from system design to production.",
+    "React · Next.js · Node.js · MongoDB · Python · LLMs."
   ],
-  "about": "Senior Software Engineer with 4+ years of experience building production web and mobile applications across React, Next.js, React Native, TypeScript, and Node.js. I have led a 5-engineer team from architecture to launch and build AI/RAG workflows using Python, embeddings, and vector search for grounded LLM experiences.",
-  "now": "shipping full-stack products & AI/RAG features at The Loom.",
+  "about": "Senior Software Engineer with 4+ years of experience delivering full-stack web and mobile products using the MERN stack (MongoDB, Express, React, Node.js), Next.js, React Native, and TypeScript. I have led a 5-developer team end-to-end and build GenAI & RAG systems with Python, FastAPI, embeddings, vector databases, and LLM orchestration for grounded, low-latency AI experiences.",
+  "now": "scaling MERN, React Native & AI/RAG systems at The Loom.",
   "links": [
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/rishabh1299", "url": "https://www.linkedin.com/in/rishabh1299"},
-    {"kind": "website", "label": "Portfolio", "handle": "rishabh-portfolio-coral.vercel.app", "url": "https://rishabh-portfolio-coral.vercel.app/"}
+    {"kind": "website", "label": "Portfolio", "handle": "rishabh-portfolio-coral.vercel.app", "url": "https://rishabh-portfolio-coral.vercel.app/"},
+    {"kind": "github", "label": "GitHub", "handle": "20+ public repos", "url": "https://github.com/rishabhkumar1211?tab=repositories"}
   ],
-  "work_subtitle": "architecture, UI systems & AI engineering",
+  "work_subtitle": "MERN, TypeScript UI systems & GenAI engineering",
   "projects": [
     {"repo": "Ai-resume", "description": "AI-powered ATS resume optimizer using React, DOCX parsing, and Groq LLM API proxy.", "language": "JavaScript", "language_color": "#f1e05a"},
     {"repo": "virtualizedTable", "description": "High-performance virtualized data table built with React, TypeScript & react-window.", "language": "TypeScript", "language_color": "#3178c6"},
     {"repo": "Nested-Dnd", "description": "Multi-level nested drag-and-drop list engine engineered with React and TypeScript.", "language": "TypeScript", "language_color": "#3178c6"},
-    {"repo": "jira-clone", "description": "Full-stack Kanban workflow platform built with React, Node.js, MongoDB & MUI.", "language": "JavaScript", "language_color": "#f1e05a"}
+    {"repo": "jira-clone", "description": "Full-stack Kanban workflow platform built with React, Node.js, MongoDB & MUI.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "authenticated-login-and-dashboard", "description": "Role-based auth & analytics dashboard with React, TypeScript, Redux Toolkit & MUI.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "VehicleBooking-backend", "description": "RESTful vehicle rental backend API built with Node.js, Express, Sequelize & SQL.", "language": "JavaScript", "language_color": "#f1e05a"}
   ],
-  "tools": ["react", "nextjs", "ts", "nodejs", "redux", "py", "fastapi", "postgres", "mongodb", "redis", "docker", "git"]
+  "tools": [
+    "react", "nextjs", "ts", "js", "nodejs", "express", "redux", "tailwind", "mongodb", "postgres", "redis", "graphql",
+    "py", "fastapi", "django", "pytorch", "docker", "aws", "vercel", "firebase", "nginx", "linux", "jest", "git"
+  ]
 }
